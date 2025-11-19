@@ -1,0 +1,16 @@
+CustomerID,FirstName,LastName,Email,Phone,Address,City,State,ZipCode,DateRegistered
+1,John,Smith,john.smith@email.com,555-0101,123 Main St,Seattle,WA,98101,2024-01-15
+2,Sarah,Johnson,sarah.j@email.com,555-0102,456 Oak Ave,Portland,OR,97201,2024-01-20
+3,Michael,Williams,m.williams@email.com,555-0103,789 Pine Rd,San Francisco,CA,94102,2024-02-05
+4,Emily,Brown,emily.brown@email.com,555-0104,321 Elm St,Denver,CO,80201,2024-02-12
+5,David,Jones,david.jones@email.com,555-0105,654 Maple Dr,Austin,TX,78701,2024-02-18
+6,Jennifer,Garcia,j.garcia@email.com,555-0106,987 Cedar Ln,Phoenix,AZ,85001,2024-03-01
+7,Robert,Martinez,robert.m@email.com,555-0107,147 Birch Way,Boston,MA,02101,2024-03-10
+8,Lisa,Rodriguez,lisa.rod@email.com,555-0108,258 Spruce Ct,Chicago,IL,60601,2024-03-15
+9,James,Hernandez,james.h@email.com,555-0109,369 Willow Pl,Miami,FL,33101,2024-03-22
+10,Maria,Lopez,maria.lopez@email.com,555-0110,741 Ash Blvd,New York,NY,10001,2024-04-01
+11,William,Gonzalez,w.gonzalez@email.com,555-0111,852 Poplar St,Los Angeles,CA,90001,2024-04-05
+12,Patricia,Wilson,patricia.w@email.com,555-0112,963 Hickory Ave,Atlanta,GA,30301,2024-04-12
+13,Richard,Anderson,r.anderson@email.com,555-0113,159 Walnut Rd,Philadelphia,PA,19101,2024-04-18
+14,Linda,Thomas,linda.thomas@email.com,555-0114,357 Chestnut Dr,Dallas,TX,75201,2024-04-25
+15,Charles,Taylor,c.taylor@email.com,555-0115,486 Sycamore Ln,Houston,TX,77001,2024-05-02

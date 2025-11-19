@@ -1,0 +1,16 @@
+EmployeeID,FirstName,LastName,Email,Phone,Department,Position,HireDate,Salary,ManagerID
+501,Alice,Anderson,alice.anderson@company.com,555-1001,Sales,Sales Manager,2020-03-15,75000,
+502,Bob,Baker,bob.baker@company.com,555-1002,Sales,Sales Representative,2021-06-01,55000,501
+503,Carol,Clark,carol.clark@company.com,555-1003,Sales,Sales Representative,2022-01-10,52000,501
+504,Dan,Davis,dan.davis@company.com,555-1004,IT,IT Manager,2019-08-20,85000,
+505,Eve,Evans,eve.evans@company.com,555-1005,IT,Systems Administrator,2021-03-12,65000,504
+506,Frank,Foster,frank.foster@company.com,555-1006,IT,Developer,2022-07-15,70000,504
+507,Grace,Green,grace.green@company.com,555-1007,HR,HR Manager,2018-05-10,72000,
+508,Henry,Harris,henry.harris@company.com,555-1008,HR,HR Specialist,2021-11-01,56000,507
+509,Iris,Irving,iris.irving@company.com,555-1009,Finance,Finance Manager,2019-02-14,80000,
+510,Jack,Jackson,jack.jackson@company.com,555-1010,Finance,Accountant,2020-09-22,62000,509
+511,Kate,Kelly,kate.kelly@company.com,555-1011,Marketing,Marketing Manager,2020-04-18,73000,
+512,Leo,Lewis,leo.lewis@company.com,555-1012,Marketing,Marketing Specialist,2022-02-25,58000,511
+513,Mia,Moore,mia.moore@company.com,555-1013,Operations,Operations Manager,2019-07-08,78000,
+514,Nick,Nelson,nick.nelson@company.com,555-1014,Operations,Operations Coordinator,2021-10-15,54000,513
+515,Olivia,Owen,olivia.owen@company.com,555-1015,Customer Service,CS Manager,2020-12-01,68000,

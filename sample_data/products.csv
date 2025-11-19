@@ -1,0 +1,21 @@
+ProductID,ProductName,Category,Price,StockQuantity,Supplier,Description,DateAdded
+101,Laptop Pro 15,Electronics,1299.99,45,TechCorp,High-performance laptop with 15-inch display,2024-01-10
+102,Wireless Mouse,Electronics,29.99,150,TechCorp,Ergonomic wireless mouse with USB receiver,2024-01-10
+103,Office Chair Deluxe,Furniture,349.99,30,ComfortPlus,Ergonomic office chair with lumbar support,2024-01-12
+104,Standing Desk,Furniture,599.99,20,ComfortPlus,Adjustable height standing desk,2024-01-12
+105,Notebook Set,Office Supplies,12.99,200,PaperWorld,Set of 3 spiral notebooks,2024-01-15
+106,Pen Pack,Office Supplies,8.99,300,PaperWorld,Pack of 12 ballpoint pens,2024-01-15
+107,USB-C Hub,Electronics,49.99,80,TechCorp,7-in-1 USB-C hub with HDMI and ethernet,2024-01-20
+108,Desk Lamp LED,Electronics,39.99,60,BrightLight,Adjustable LED desk lamp with touch control,2024-01-22
+109,Filing Cabinet,Furniture,189.99,25,ComfortPlus,4-drawer metal filing cabinet,2024-02-01
+110,Monitor 27 inch,Electronics,399.99,40,TechCorp,27-inch 4K monitor with HDR,2024-02-05
+111,Keyboard Mechanical,Electronics,149.99,55,TechCorp,RGB mechanical gaming keyboard,2024-02-10
+112,Desk Organizer,Office Supplies,24.99,100,PaperWorld,Wooden desk organizer with compartments,2024-02-12
+113,Whiteboard,Office Supplies,79.99,35,PaperWorld,Magnetic whiteboard 4x3 feet,2024-02-15
+114,Bookshelf,Furniture,229.99,18,ComfortPlus,5-shelf wooden bookshelf,2024-02-20
+115,Webcam HD,Electronics,89.99,70,TechCorp,1080p HD webcam with microphone,2024-02-25
+116,Headphones Wireless,Electronics,179.99,65,TechCorp,Noise-canceling wireless headphones,2024-03-01
+117,Printer All-in-One,Electronics,249.99,30,TechCorp,Wireless all-in-one printer scanner copier,2024-03-05
+118,Desk Mat,Office Supplies,19.99,120,PaperWorld,Large desk mat with stitched edges,2024-03-10
+119,Conference Table,Furniture,899.99,10,ComfortPlus,8-person conference table with cable management,2024-03-15
+120,Calculator,Office Supplies,16.99,90,PaperWorld,Scientific calculator with large display,2024-03-20
